@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.*
+*.tfvars
+
+# Terraform plan files
+*.plan
+tfplan
+
+# Crash logs
+crash.log
+
+# Sensitive files
+*.pem
+*.key
