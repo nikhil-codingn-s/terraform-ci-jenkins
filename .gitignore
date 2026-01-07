@@ -1,16 +1,20 @@
-# Terraform
+# Terraform provider cache
 .terraform/
+.terraform.lock.hcl
+
+# State files
 terraform.tfstate
 terraform.tfstate.*
-*.tfvars
 
-# Terraform plan files
+# Sensitive
+*.tfvars
+*.pem
+*.key
+
+# Terraform plans
 *.plan
 tfplan
 
 # Crash logs
 crash.log
 
-# Sensitive files
-*.pem
-*.key
